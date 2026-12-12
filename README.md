@@ -71,7 +71,7 @@ A smart plant watering project designed to monitor soil moisture and control wat
 - Prepare for software development placements.
 
 ## 🤝 Connect With Me
-
+- 📸 Instagram: [@harxx._.08](https://www.instagram.com/harxx._.08/)
 - 💼 LinkedIn: [Harshith](https://www.linkedin.com/in/harshithj08)
 - 🐙 GitHub: [Harshith90op](https://github.com/Harshith90op)
 
