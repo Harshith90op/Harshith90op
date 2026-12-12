@@ -26,10 +26,11 @@
 - 🔌 Exploring Internet of Things (IoT).
 - 🎯 Goal: Become a skilled software developer and build real-world applications.
 
+
 ## 🛠️ Languages & Technologies
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=c,python,html,css,arduino,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,c,arduino" />
 </p>
 
 ## 📂 My Projects
